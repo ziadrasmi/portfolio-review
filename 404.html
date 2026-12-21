@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+
+  <title>404 · Page not found | Ziad Rasmi</title>
+
+  <link rel="icon" id="favicon" href="/assets/zr.svg">
+
+  <style>
+    :root {
+      --background: #F7F8FC;
+      --heading: #171A22;
+      --description: #50596B;
+      --accent: #2446D8;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100svh;
+      margin: 0;
+      padding: 32px 20px;
+      display: grid;
+      place-items: center;
+      background: var(--background);
+      color: var(--heading);
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      width: min(100%, 600px);
+      text-align: center;
+    }
+
+    .signature {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -.04em;
+      margin-bottom: clamp(32px, 7vh, 80px);
+    }
+    .error-code {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--heading);
+      font-size: clamp(92px, 24vw, 188px);
+      font-weight: 850;
+      line-height: 1;
+      gap: .025em;
+    }
+    .zero {
+      display: grid;
+      place-items: center;
+      width: .67em;
+      height: .76em;
+      background: var(--accent);
+      border-radius: 48%;
+      transform-origin: center bottom;
+    }
+    .eyes {
+      display: flex;
+      gap: .038em;
+    }
+    .eyes i {
+      display: grid;
+      place-items: center;
+      width: .19em;
+      height: .28em;
+      background: white;
+      border-radius: 50%;
+    }
+    .eyes i::before {
+      content: "";
+      width: .088em;
+      height: .135em;
+      background: var(--heading);
+      border-radius: 50%;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .zero { animation: hop 850ms 1.9s ease-in-out; }
+      .eyes { animation: blink 3.4s; }
+      .eyes i::before { animation: search 3.4s ease-in-out; }
+      @keyframes search {
+        0%, 10%, 90%, 100% { transform: none; }
+        19%, 36% { transform: translateX(-49%); }
+        46%, 70% { transform: translateX(49%); }
+      }
+      @keyframes blink {
+        0%, 5%, 10%, 82%, 87%, 100% { transform: none; }
+        7%, 85% { transform: scaleY(.05); }
+      }
+      @keyframes hop {
+        0%, 100% { transform: none; }
+        20%, 75% { transform: scale(1.06,.88); }
+        47% { transform: translateY(-23%) rotate(8deg); }
+      }
+    }
+    @media (max-height: 620px) {
+      .signature { margin-bottom: 16px; }
+      .error-code { font-size: 90px; }
+    }
+
+    h1 {
+      margin: 24px 0 10px;
+      font-size: clamp(30px, 5vw, 44px);
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 24px;
+    }
+
+    p {
+      color: var(--description);
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 12px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      color: var(--accent);
+      background: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    nav .primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    nav a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <div class="signature">
+      <img id="mark" src="/assets/zr.svg" alt="" width="34" height="34"> Ziad Rasmi.
+    </div>
+    <div class="error-code" aria-hidden="true">
+      4<span class="zero"><span class="eyes"><i></i><i></i></span></span>4
+    </div>
+
+    <h1>404 · Page not found</h1>
+    <p>Even the zero looked both ways. No page in sight.</p>
+
+    <div lang="ar" dir="rtl">
+      <h2>الصفحة مش موجودة</h2>
+      <p>حتى الصفر بصّ يمين وشمال وملقاش الصفحة.</p>
+    </div>
+
+    <nav aria-label="Return to the portfolio">
+
+      <a class="primary"
+         href="/index.html"
+         data-page="index.html">
+        ← Back to portfolio
+      </a>
+
+      <a href="/index-ar.html"
+         data-page="index-ar.html"
+         lang="ar" dir="rtl">
+        العودة إلى البورتفوليو →
+      </a>
+
+    </nav>
+
+  </main>
+
+  <script>
+    const base = new URL(
+      location.protocol === 'file:' ? './' : '/',
+      location.href
+    );
+
+    const currency = new URLSearchParams(location.search).get('currency');
+
+    document.querySelector('#favicon').href =
+      new URL('assets/zr.svg', base).href;
+
+    document.querySelector('#mark').src = document.querySelector('#favicon').href;
+
+    document.querySelectorAll('[data-page]').forEach(link => {
+      const url = new URL(link.dataset.page, base);
+
+      if (currency === 'USD' || currency === 'EGP') {
+        url.searchParams.set('currency', currency);
+      }
+
+      link.href = url.href;
+    });
+  </script>
+</body>
+</html>

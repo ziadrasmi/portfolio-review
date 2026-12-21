@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefly | SaaS Landing Page Concept by Ziad Rasmi</title>
+    <meta name="description" content="Explore Briefly, a design workspace concept landing page by Ziad Rasmi featuring a product preview and interactive monthly and annual pricing.">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <nav class="portfolio-bar" aria-label="Portfolio navigation">
+      <a href="../../index.html#projects">← Back to portfolio</a>
+
+      <span>Concept project</span>
+
+      <a href="../../index.html?inspiration=Briefly#contact">
+         Get a similar website ↗
+      </a>
+    </nav>
+    <header class="site-header container">
+  <a class="logo" href="./index.html">briefly.</a>
+  <nav class="main-nav" aria-label="Main navigation">
+  <a href="#features">Features</a>
+  <a href="#how-it-works">How it works</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#faq">FAQ</a>
+  </nav>
+    </header>
+
+<main>
+  <section class="hero container">
+    <p class="eyebrow">LESS GUESSWORK. CLEARER BRIEFS.</p>
+
+    <h1>Turn scattered requests into clear project briefs.</h1>
+
+    <p class="hero-description">
+      A concept workspace for collecting the details
+      before the design begins.
+    </p>
+
+    <a class="button" href="#preview">Explore the preview</a>
+
+    <p class="demo-note">
+      Concept product — no signup or payment is available.
+    </p>
+  </section>
+
+  <section class="preview container" id="preview">
+  <div class="preview-heading">
+    <div>
+      <p class="eyebrow">YOUR WORKSPACE</p>
+      <h2>Project briefs</h2>
+    </div>
+
+    <span class="preview-label">Static preview</span>
+  </div>
+
+  <div class="project-board">
+    <article class="brief-card">
+      <span class="status status-new">New</span>
+      <h3>Coffee shop website</h3>
+      <p>A welcoming website for a neighbourhood coffee shop.</p>
+      <span class="project-type">Website design</span>
+    </article>
+
+    <article class="brief-card">
+      <span class="status status-review">In review</span>
+      <h3>Skincare packaging</h3>
+      <p>A clear visual direction for a new skincare collection.</p>
+      <span class="project-type">Packaging design</span>
+    </article>
+
+    <article class="brief-card">
+      <span class="status status-ready">Ready</span>
+      <h3>Fitness brand identity</h3>
+      <p>A focused brief for an independent fitness coach.</p>
+      <span class="project-type">Brand identity</span>
+    </article>
+  </div>
+
+  <p class="demo-note">
+    Example briefs only — this preview does not save or manage projects.
+  </p>
+  </section>
+  <section class="content-section container" id="features">
+  <p class="eyebrow">WHY BRIEFLY?</p>
+  <h2 class="section-title">Start with clarity.</h2>
+
+  <div class="features-grid">
+    <article class="feature-card">
+      <span class="feature-number">01</span>
+      <h3>Clear requirements</h3>
+      <p>
+        Bring goals, deliverables, and references
+        together in one clear brief.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <span class="feature-number">02</span>
+      <h3>Fewer missing details</h3>
+      <p>
+        Make space for the questions that matter
+        before design work begins.
+      </p>
+    </article>
+
+    <article class="feature-card">
+      <span class="feature-number">03</span>
+      <h3>One place to review</h3>
+      <p>
+        Keep the project direction together
+        instead of scattered across messages.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="content-section container" id="how-it-works">
+  <p class="eyebrow">HOW IT WOULD WORK</p>
+  <h2 class="section-title">From request to direction.</h2>
+
+  <ol class="process-list">
+    <li>
+      <strong>Collect</strong>
+      <p>Gather the project goals, references, and deliverables.</p>
+    </li>
+
+    <li>
+      <strong>Clarify</strong>
+      <p>Review the details and resolve open questions.</p>
+    </li>
+
+    <li>
+      <strong>Start</strong>
+      <p>Begin the design work with an agreed direction.</p>
+    </li>
+  </ol>
+</section>
+<section class="content-section container" id="pricing">
+  <p class="eyebrow">CONCEPT PRICING</p>
+  <h2 class="section-title">A plan for your workflow.</h2>
+
+  <div class="billing-toggle" role="group" aria-label="Billing period">
+    <button
+      type="button"
+      id="billing-monthly"
+      aria-pressed="true"
+      disabled
+    >
+      Monthly
+    </button>
+
+    <button
+      type="button"
+      id="billing-annual"
+      aria-pressed="false"
+      disabled
+    >
+      Annual
+    </button>
+  </div>
+
+  <div class="pricing-grid">
+    <article class="plan-card">
+      <h3>Starter</h3>
+      <p>For independent designers.</p>
+
+      <p class="plan-price">
+        <span id="starter-price">$12</span>
+        <span class="billing-period">/month</span>
+      </p>
+
+      <p class="billing-note" id="starter-billing">
+        Billed monthly.
+      </p>
+
+      <ul>
+        <li>Organized project briefs</li>
+        <li>Reference links</li>
+        <li>Project status overview</li>
+      </ul>
+
+      <a class="button" href="#preview">View concept</a>
+    </article>
+
+    <article class="plan-card plan-featured">
+      <h3>Studio</h3>
+      <p>For small creative teams.</p>
+
+      <p class="plan-price">
+        <span id="studio-price">$24</span>
+        <span class="billing-period">/month</span>
+      </p>
+
+      <p class="billing-note" id="studio-billing">
+        Billed monthly.
+      </p>
+
+      <ul>
+        <li>Everything in Starter</li>
+        <li>Shared brief reviews</li>
+        <li>Team workflow overview</li>
+      </ul>
+
+      <a class="button" href="#preview">View concept</a>
+    </article>
+  </div>
+
+  <p class="demo-note">
+    Illustrative plans only. No subscriptions or payments are available.
+  </p>
+</section>
+<section class="content-section container" id="faq">
+  <p class="eyebrow">COMMON QUESTIONS</p>
+  <h2 class="section-title">Before you explore.</h2>
+
+  <div class="faq-list">
+    <details>
+      <summary>Is Briefly a working application?</summary>
+      <p>
+        Briefly is a fictional product concept.
+        This page demonstrates its design and pricing interaction.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I sign up or buy a plan?</summary>
+      <p>
+        No. The plans are illustrative.
+        No accounts, subscriptions, or payments are available.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does the preview save project information?</summary>
+      <p>
+        No. The project cards contain static examples.
+        This website does not save or manage project briefs.
+      </p>
+    </details>
+  </div>
+</section>
+</main>
+<footer class="site-footer container">
+  <a class="logo" href="./index.html">briefly.</a>
+
+  <p class="demo-note">
+    A fictional product concept built as a learning project.
+  </p>
+
+  <a class="footer-link" href="#preview">Back to the preview ↑</a>
+</footer>
+<script src="../../analytics.js" defer></script>
+<script src="../../currency-navigation.js" defer></script>
+  </body>
+</html>

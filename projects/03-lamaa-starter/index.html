@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <title>لَمعة | نموذج موقع للعناية بالسيارات | زياد رسمي</title>
+  <meta name="description" content="لَمعة مشروع تجريبي لصفحة هبوط عربية للعناية بالسيارات، من تصميم وتطوير زياد رسمي، يعرض الخدمات ومعرض الصور وتجربة الاستعلام عن الأسعار.">
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header container">
+
+    <a href="./index.html" class="brand">
+      لَمعة<span>.</span>
+      <small lang="en">LAMAA</small>
+    </a>
+
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#gallery">المعرض</a>
+        <a href="#services">الخدمة</a>
+        <a href="#faq">الأسئلة</a>
+        <a class="header-link" href="#quote">اطلب سعر</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero container" aria-labelledby="hero-title">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">تلميع سيارات • مدينة نصر</p>
+
+        <h1 id="hero-title">
+          كل تفصيلة
+          <span>تستحق اللمعة.</span>
+        </h1>
+
+        <p class="hero-description">
+          تلميع خارجي يبرز جمال دهان سيارتك ويعيد إليه
+          بريقه، بعناية تبدأ من أصغر التفاصيل.
+        </p>
+
+        <a class="button" href="#quote">
+          اطلب سعر التلميع
+          <span aria-hidden="true">←</span>
+        </a>
+
+      </div>
+
+      <figure class="hero-visual">
+        <img
+            src="./assets/hero-car.webp"
+            alt="انعكاسات الإضاءة على دهان سيارة داكنة"
+            width="1440"
+            height="810"
+            fetchpriority="high"
+            srcset="./assets/hero-car-768.webp 768w, ./assets/hero-car.webp 1440w"
+            sizes="(max-width: 760px) 90vw, 55vw"
+            loading="eager"
+        >
+      </figure>
+
+    </section>
+<section class="content-section container"
+         id="gallery"
+         aria-labelledby="gallery-title">
+
+  <div class="section-heading">
+    <h2 id="gallery-title">الجمال في التفاصيل.</h2>
+
+    <p>
+      من انعكاسات الإضاءة إلى بريق الدهان،
+      كل سطح في سيارتك يستحق العناية.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <figure class="gallery-card">
+      <img
+        src="./assets/gallery-hood.webp"
+        alt="انعكاسات الضوء على غطاء محرك سيارة داكنة"
+        width="1000"
+        height="750"
+        loading="lazy"
+        srcset="./assets/gallery-hood-640.webp 640w, ./assets/gallery-hood.webp 1000w"
+        sizes="(max-width: 760px) 90vw, 33vw"
+        decoding="async"
+      >
+      <figcaption>بريق الدهان</figcaption>
+    </figure>
+
+    <figure class="gallery-card">
+      <img
+        src="./assets/gallery-side.webp"
+        alt="تفاصيل انعكاسات الإضاءة على جانب السيارة"
+        width="1000"
+        height="750"
+        loading="lazy"
+        srcset="./assets/gallery-side-640.webp 640w, ./assets/gallery-side.webp 1000w"
+        sizes="(max-width: 760px) 90vw, 33vw"
+        decoding="async"
+      >
+      <figcaption>وضوح الانعكاسات</figcaption>
+    </figure>
+
+    <figure class="gallery-card">
+      <img
+        src="./assets/gallery-polish.webp"
+        alt="ماكينة تلميع احترافية أثناء العناية بدهان السيارة"
+        width="1000"
+        height="750"
+        loading="lazy"
+        srcset="./assets/gallery-polish-640.webp 640w, ./assets/gallery-polish.webp 1000w"
+        sizes="(max-width: 760px) 90vw, 33vw"
+        decoding="async"
+      >
+      <figcaption>دقة التلميع</figcaption>
+    </figure>
+
+  </div>
+
+  <p class="gallery-note">
+    صور توضيحية لخدمة التلميع ضمن المشروع التجريبي.
+  </p>
+</section>
+<section class="content-section container"
+         id="services"
+         aria-labelledby="services-title">
+
+  <div class="section-heading">
+
+    <h2 id="services-title">عناية تبدأ من أصغر تفصيلة.</h2>
+
+    <p>
+      مراحل مدروسة للعناية بدهان سيارتك وتحسين مظهره
+      حسب حالته.
+    </p>
+
+  </div>
+
+  <ol class="service-steps" role="list">
+
+    <li class="service-card">
+
+      <span class="step-number" aria-hidden="true">01</span>
+
+      <h3>معاينة الدهان</h3>
+
+      <p>
+        فحص حالة الدهان وتحديد آثار الاستخدام والخدوش
+        السطحية لاختيار طريقة التلميع المناسبة.
+      </p>
+
+    </li>
+
+    <li class="service-card">
+
+      <span class="step-number" aria-hidden="true">02</span>
+
+      <h3>تجهيز السطح</h3>
+
+      <p>
+        تنظيف السطح وإزالة الشوائب وتجهيز الدهان
+        قبل بدء عملية التلميع.
+      </p>
+
+    </li>
+
+    <li class="service-card">
+
+      <span class="step-number" aria-hidden="true">03</span>
+
+      <h3>التلميع الخارجي</h3>
+
+      <p>
+        تحسين بريق الدهان وتقليل مظهر العيوب السطحية
+        للوصول لأفضل نتيجة تسمح بها حالة السيارة.
+      </p>
+
+    </li>
+
+  </ol>
+
+  <div class="service-benefits">
+
+    <h3>إيه اللي هتستفيده؟</h3>
+
+    <ul>
+      <li>بريق أوضح للدهان.</li>
+      <li>تحسين مظهر الخدوش السطحية.</li>
+      <li>تشطيب متناسق يعكس جمال السيارة.</li>
+    </ul>
+
+  </div>
+
+</section>
+<section class="content-section container"
+         id="faq"
+         aria-labelledby="faq-title">
+
+  <div class="section-heading">
+    <h2 id="faq-title">الأسئلة الشائعة.</h2>
+    <p>كل اللي محتاج تعرفه قبل تلميع سيارتك.</p>
+  </div>
+
+  <div class="faq-list">
+
+    <details class="faq-item">
+      <summary>سعر التلميع بيتحدد إزاي؟</summary>
+      <p>
+        السعر بيتحدد حسب فئة السيارة وحالة الدهان
+        ونوع المعالجة المطلوبة. السعر النهائي بعد المعاينة.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>هل التلميع بيشيل كل الخدوش؟</summary>
+      <p>
+        التلميع ممكن يقلل مظهر الخدوش السطحية،
+        أما الخدوش العميقة فبتحتاج تقييم ومعالجة مناسبة.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>هل لازم أحجز قبل ما أجي؟</summary>
+      <p>
+        يفضل التواصل مسبقًا لتنسيق موعد المعاينة
+        وتحديد الوقت المناسب للخدمة.
+      </p>
+    </details>
+
+    <details class="faq-item">
+      <summary>إيه الفرق بين التلميع والحماية؟</summary>
+      <p>
+        التلميع بيحسن مظهر الدهان وبريقه،
+        بينما الحماية بتساعد في الحفاظ على السطح
+        حسب نوع المادة المستخدمة.
+        الحماية الإضافية بتتحدد بالاتفاق.
+      </p>
+    </details>
+
+  </div>
+
+</section>
+    <section class="quote-section container" id="quote">
+
+      <div class="quote-heading">
+        <p class="eyebrow">خطوتك الأولى</p>
+        <h2>اطلب سعر التلميع</h2>
+        <p>اختار فئة سيارتك وجهّز رسالة الاستفسار.</p>
+      </div>
+
+      <form class="quote-form">
+
+        <label for="car-type">فئة السيارة</label>
+
+        <select id="car-type" name="car-type">
+          <option value="">اختار فئة سيارتك</option>
+          <option value="sedan">سيدان</option>
+          <option value="hatchback">هاتشباك</option>
+          <option value="suv">SUV</option>
+          <option value="unknown">مش متأكد</option>
+        </select>
+
+        <label for="quote-message">معاينة الرسالة</label>
+
+        <textarea
+          id="quote-message"
+          rows="4"
+          readonly
+          placeholder="رسالتك هتظهر هنا بعد الاختيار."
+        ></textarea>
+
+        <button class="button" id="copy-button" type="button" disabled>
+          انسخ رسالة الاستفسار
+        </button>
+
+        <p class="form-note">
+          نموذج تجريبي. يمكنك معاينة الرسالة ونسخها.
+        </p>
+
+        <p id="copy-status" role="status"></p>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer container">
+    <p>لَمعة — مشروع تصوري لنشاط افتراضي.</p>
+    <a href="../../index.html#projects">العودة للبورتفوليو</a>
+  </footer>
+<script src="../../analytics.js" defer></script>
+<script src="../../currency-navigation.js" defer></script>
+</body>
+</html>
